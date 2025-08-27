@@ -1,0 +1,8 @@
+{
+  "sepolia": {
+    "PhantomToken": {
+      "address": "0x25d3c9805C9f77Bd80b7ec5571549b19bF9F2717",
+      "startBlock": 9068026
+    }
+  }
+}
